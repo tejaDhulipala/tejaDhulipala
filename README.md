@@ -1,6 +1,6 @@
 Hi, I'm Teja!
 
-I'm passionate about all things problem-solving. I'm a student at Stanford studying CS, EE, or math and a private pilot, which is where a lot of my project ideas come from.
+I'm passionate about all things problem-solving. I'm a student at Stanford studying CS, math, or EE and a private pilot, which is where a lot of my project ideas come from.
 
 ## Projects
 
